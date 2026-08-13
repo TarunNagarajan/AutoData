@@ -1,0 +1,1 @@
+{"checks":{"deterministic_no_network":true,"mode_valid":true,"output_directory":true,"policy":true,"safety_config_boundary":true,"solver_contracts":true,"sqlite_wal":true,"task_mix":true},"run_id":"ad-85af30e8a21fc58d","status":"ok"}

@@ -1,0 +1,1 @@
+{"accepted":6,"budget":{"consumed":6.0,"limit":100000.0,"reserved":0.0},"evaluated":6,"failure_categories":{"duplicate":26,"weak_all_zero":1},"generated":32,"provider_attempts":36,"raw_requests":"omitted","rounds":4,"run_id":"ad-85af30e8a21fc58d","schema_version":2}
